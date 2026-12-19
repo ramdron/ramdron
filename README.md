@@ -14,6 +14,7 @@ Están aquí en GitHub y las puedes descargar.
 |---|---|
 | **[dji-clip-rescue](https://github.com/ramdron/dji-clip-rescue)** | Recupera los clips de DJI que quedaron cortados cuando se apagó el dron o se desconectó la batería (O4, O4 Pro, O3, Avata, Neo, Mini). Trae programa para Windows. |
 | **[media-metadata-cleaner](https://github.com/ramdron/media-metadata-cleaner)** | Quita el GPS, la fecha y los datos de la cámara de tus fotos y videos antes de publicarlos, sin perder calidad. Trae programa para Windows. |
+| **[fpv-clip-finder](https://github.com/ramdron/fpv-clip-finder)** | Busca tomas en tus propios videos escribiendo lo que quieres («atardecer sobre el agua»). Describe cada clip con IA que corre en tu computadora; nada sale de ella. Trae programa para Windows. |
 | **[ramdron-fpv-mentor](https://github.com/ramdron/ramdron-fpv-mentor)** | Mentor de drones FPV para tu IA: te ayuda a volar, a encontrar fallas y a grabar tus vuelos. |
 | **[mentor-creadores](https://github.com/ramdron/mentor-creadores)** | Mentor para quien empieza a subir videos, de cualquier tema, y una guía para hacer tu propio mentor. |
 
